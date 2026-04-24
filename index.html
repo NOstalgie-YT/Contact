@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressum – N-Ostalgie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f9f8f6;
+      --surface: #ffffff;
+      --border: #e8e6e1;
+      --text-primary: #1a1917;
+      --text-secondary: #6b6860;
+      --text-muted: #9e9c96;
+      --accent: #c0392b;
+      --accent-light: #fdf1f0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    .header {
+      margin-bottom: 2.5rem;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .yt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      border: 1px solid #f0c0bb;
+      transition: background 0.15s;
+    }
+    .yt-badge:hover { background: #f9e0de; }
+
+    .yt-badge svg { width: 14px; height: 14px; }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 0.3rem;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+
+    .card-header {
+      padding: 1rem 1.5rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .card-body {
+      padding: 1.25rem 1.5rem;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      gap: 1rem;
+    }
+    .row:last-child { border-bottom: none; }
+
+    .row-key {
+      color: var(--text-muted);
+      font-weight: 300;
+      flex-shrink: 0;
+      min-width: 90px;
+    }
+
+    .row-val {
+      color: var(--text-primary);
+      text-align: right;
+      font-weight: 400;
+    }
+
+    .row-val a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .row-val a:hover { text-decoration: underline; }
+
+    .note {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      padding: 1.25rem 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <div>
+      <h1>Contact</h1>
+      <p class="subtitle">Legal notice &amp; contact information</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-label">Channel Owner</span>
+    </div>
+    <div class="card-body">
+      <div class="row">
+        <span class="row-key">Channel</span>
+        <span class="row-val">N-Ostalgie</span>
+      </div>
+      <div class="row">
+        <span class="row-key">YouTube</span>
+        <span class="row-val"><a href="https://www.youtube.com/@N_Ostalgie" target="_blank">www.youtube.com/@N_Ostalgie</a></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-label">Address</span>
+    </div>
+    <div class="card-body">
+      <div class="row">
+        <span class="row-key">Name</span>
+        <span class="row-val">Mujeeb ur Rehman</span>
+      </div>
+      <div class="row">
+        <span class="row-key">City</span>
+        <span class="row-val">Dera Ismail Khan</span>
+      </div>
+      <div class="row">
+        <span class="row-key">Province</span>
+        <span class="row-val">Khyber Pakhtunkhwa</span>
+      </div>
+      <div class="row">
+        <span class="row-key">ZIP</span>
+        <span class="row-val">29111</span>
+      </div>
+      <div class="row">
+        <span class="row-key">Country</span>
+        <span class="row-val">Pakistan</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-label">Contact</span>
+    </div>
+    <div class="card-body">
+      <div class="row">
+        <span class="row-key">E-Mail</span>
+        <span class="row-val"><a href="mailto:tehsilkhan209@gmail.com">tehsilkhan209@gmail.com</a></span>
+      </div>
+    </div>
+    <div class="note">
+      For inquiries, collaborations or copyright questions please use the e-mail above.
+      Response time is usually within 48 hours.
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 N-Ostalgie &nbsp;·&nbsp; All rights reserved
+  </div>
+
+</div>
+</body>
+</html>
